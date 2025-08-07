@@ -1,0 +1,14 @@
+{
+  "title": "PDFLingo",
+  "subtitle": "AI 기반 도서 번역으로 글로벌 소통 강화",
+  "what_is_this": "이것은 무엇입니까?",
+  "intro": "<b>PDFLingo</b>는 대형 언어 모델(LLM)을 활용하여 책과 장문의 콘텐츠를 여러 언어 간에 높은 정확도와 맥락 인식으로 번역하는 최첨단 도구입니다. 출판사, 저자, 교육자, 글로벌 기업에 적합합니다.",
+  "features_title": "주요 기능",
+  "feature_1": "영어, 중국어, 스페인어, 프랑스어 등 50개 이상의 언어 지원",
+  "feature_2": "문학적 스타일, 맥락, 형식 보존",
+  "feature_3": "챕터 또는 전체 도서의 일괄 번역 지원",
+  "feature_4": "빠르고 안전하며 프라이버시 중시",
+  "demo_coming": "데모 곧 공개!",
+  "contact_us": "협업 또는 얼리 액세스는 문의해 주세요.",
+  "copyright": "© {{year}} PDFLingo. All rights reserved."
+}

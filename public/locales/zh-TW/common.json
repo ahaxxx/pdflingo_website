@@ -1,0 +1,14 @@
+{
+  "title": "PDFLingo",
+  "subtitle": "以AI驅動的書籍翻譯，賦能全球溝通",
+  "what_is_this": "這是什麼？",
+  "intro": "<b>PDFLingo</b> 是一款前沿工具，基於大型語言模型（LLM），能夠高品質地將書籍和長文本於多種語言間翻譯，兼顧上下文與準確性。適用於出版商、作者、教育者及全球企業。",
+  "features_title": "主要功能",
+  "feature_1": "支持50+種語言，包括英語、中文、西班牙語、法語等",
+  "feature_2": "保留文學風格、上下文與格式",
+  "feature_3": "支援章節或整本書批量翻譯",
+  "feature_4": "快速、安全、重視隱私",
+  "demo_coming": "演示即將上線！",
+  "contact_us": "如需合作或搶先體驗，請聯絡我們。",
+  "copyright": "© {{year}} PDFLingo 版權所有"
+}

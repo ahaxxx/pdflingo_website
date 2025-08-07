@@ -1,0 +1,14 @@
+{
+  "title": "PDFLingo",
+  "subtitle": "Empowering Global Communication with AI-driven Book Translation",
+  "what_is_this": "What is this?",
+  "intro": "<b>PDFLingo</b> is a cutting-edge tool leveraging Large Language Models (LLMs) to translate books and long-form content between multiple languages with high accuracy and context-awareness. Suitable for publishers, authors, educators and global businesses.",
+  "features_title": "Key Features",
+  "feature_1": "Supports 50+ languages, including English, Chinese, Spanish, French, and more",
+  "feature_2": "Preserves literary style, context, and formatting",
+  "feature_3": "Batch translation for chapters or entire books",
+  "feature_4": "Fast, secure, and privacy-focused",
+  "demo_coming": "Demo Coming Soon!",
+  "contact_us": "Contact us for collaboration or early access.",
+  "copyright": "© {{year}} PDFLingo. All rights reserved."
+}

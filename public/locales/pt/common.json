@@ -1,0 +1,14 @@
+{
+  "title": "PDFLingo",
+  "subtitle": "Impulsionando a comunicação global com tradução de livros por IA",
+  "what_is_this": "O que é isso?",
+  "intro": "<b>PDFLingo</b> é uma ferramenta de ponta que utiliza Modelos de Linguagem de Grande Escala (LLMs) para traduzir livros e conteúdos extensos entre vários idiomas com alta precisão e sensibilidade ao contexto. Adequado para editores, autores, educadores e empresas globais.",
+  "features_title": "Principais recursos",
+  "feature_1": "Suporta mais de 50 idiomas, incluindo inglês, chinês, espanhol, francês e mais",
+  "feature_2": "Preserva o estilo literário, contexto e formatação",
+  "feature_3": "Tradução em lote para capítulos ou livros inteiros",
+  "feature_4": "Rápido, seguro e focado na privacidade",
+  "demo_coming": "Demonstração em breve!",
+  "contact_us": "Entre em contato para colaboração ou acesso antecipado.",
+  "copyright": "© {{year}} PDFLingo. Todos os direitos reservados."
+}

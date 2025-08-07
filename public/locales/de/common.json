@@ -1,0 +1,14 @@
+{
+  "title": "PDFLingo",
+  "subtitle": "Globale Kommunikation mit KI-gestützter Buchübersetzung ermöglichen",
+  "what_is_this": "Was ist das?",
+  "intro": "<b>PDFLingo</b> ist ein hochmodernes Tool, das große Sprachmodelle (LLMs) nutzt, um Bücher und lange Inhalte mit hoher Genauigkeit und Kontextbewusstsein zwischen mehreren Sprachen zu übersetzen. Geeignet für Verlage, Autoren, Pädagogen und globale Unternehmen.",
+  "features_title": "Hauptfunktionen",
+  "feature_1": "Unterstützt über 50 Sprachen, darunter Englisch, Chinesisch, Spanisch, Französisch und mehr",
+  "feature_2": "Erhält literarischen Stil, Kontext und Formatierung",
+  "feature_3": "Stapelübersetzung für Kapitel oder ganze Bücher",
+  "feature_4": "Schnell, sicher und datenschutzorientiert",
+  "demo_coming": "Demo kommt bald!",
+  "contact_us": "Kontaktieren Sie uns für eine Zusammenarbeit oder einen frühen Zugang.",
+  "copyright": "© {{year}} PDFLingo. Alle Rechte vorbehalten."
+}

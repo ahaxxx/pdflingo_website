@@ -1,0 +1,14 @@
+{
+  "title": "PDFLingo",
+  "subtitle": "Favoriser la communication mondiale grâce à la traduction de livres pilotée par l'IA",
+  "what_is_this": "Qu'est-ce que c'est ?",
+  "intro": "<b>PDFLingo</b> est un outil de pointe utilisant de grands modèles linguistiques (LLM) pour traduire des livres et des contenus longs entre plusieurs langues avec une grande précision et une prise en compte du contexte. Convient aux éditeurs, auteurs, éducateurs et entreprises mondiales.",
+  "features_title": "Fonctionnalités clés",
+  "feature_1": "Prend en charge plus de 50 langues, dont l'anglais, le chinois, l'espagnol, le français, etc.",
+  "feature_2": "Préserve le style littéraire, le contexte et la mise en forme",
+  "feature_3": "Traduction par lot de chapitres ou de livres entiers",
+  "feature_4": "Rapide, sécurisé et respectueux de la vie privée",
+  "demo_coming": "Démo à venir !",
+  "contact_us": "Contactez-nous pour une collaboration ou un accès anticipé.",
+  "copyright": "© {{year}} PDFLingo. Tous droits réservés."
+}
